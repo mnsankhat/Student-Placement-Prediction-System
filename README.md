@@ -54,5 +54,5 @@ A Machine Learning-based web application that predicts whether a student will ge
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/mnsankhat/Student-Placement-Prediction-System
+git clone https://github.com/maheshsankhat/Student-Placement-Prediction-System
 cd student-placement-prediction
