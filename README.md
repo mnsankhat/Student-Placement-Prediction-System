@@ -32,3 +32,27 @@ A Machine Learning-based web application that predicts whether a student will ge
 ---
 
 ## 📂 Project Structure
+
+
+---
+
+## ⚙️ How It Works
+
+1. User inputs:
+   - CGPA
+   - IQ
+
+2. Data is passed to trained ML model
+
+3. Model predicts:
+   - ✅ Placement (Yes)
+   - ❌ Not Placed (No)
+
+---
+
+## ▶️ Run Locally
+
+### 1. Clone Repository
+```bash
+git clone https://github.com/mnsankhat/Student-Placement-Prediction-System
+cd student-placement-prediction
